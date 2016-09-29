@@ -1,2 +1,2 @@
 上課手抄單字
-![](blob:http://imgur.com/db1ef4a1-1182-4586-b324-48fb171c7948)
+<blockquote class="imgur-embed-pub" lang="en" data-id="wW3LbIi"><a href="//imgur.com/wW3LbIi">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
