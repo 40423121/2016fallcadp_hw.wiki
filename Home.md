@@ -63,3 +63,8 @@ http://i.imgur.com/wW3LbIi.jpg
 
 認識單字
 angle 角度  respectively 分別  rediused 半徑  equivalent 等同(一樣)  Construct 建構  cross-section 截面  extruding 擠壓
+union 聯合  Sketch 工程圖草圖  profile 斷面  segments 線段  equivalent 相等  automatically 自動  contour 輪廓  escape 離開
+consists of 包含  join 連接  highlight 鮮明  coincident 一模一樣  achieve 達成  constraint 約束條件  satisfy 滿足  
+hover 掃過  information 資訊  displayed 顯示  indicate 表示  horizontal 水平  entities 實體  perpendicular 垂直
+unexpected 出乎意料  two-dimensional 2D  solid 實體  transparent 透明的  roughly 大概  approximately 大約  alternating 改變
+STEP 圖檔格式
