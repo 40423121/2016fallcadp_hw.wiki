@@ -67,7 +67,7 @@ union 聯合  Sketch 工程圖草圖  profile 斷面  segments 線段  equivalen
 consists of 包含  join 連接  highlight 鮮明  coincident 一模一樣  achieve 達成  constraint 約束條件  satisfy 滿足  
 hover 掃過  information 資訊  displayed 顯示  indicate 表示  horizontal 水平  entities 實體  perpendicular 垂直
 unexpected 出乎意料  two-dimensional 2D  solid 實體  transparent 透明的  roughly 大概  approximately 大約  alternating 改變
-STEP 圖檔格式
+STEP 圖檔格式  coordinate 座標  symmetrically 對稱  corresponds 對應  references 引用  
 
 
 solvespace 作業影片
