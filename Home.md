@@ -1,7 +1,7 @@
 關鍵敘述:
 
 This is an angle bracket, with a radiused inside corner and a gusset. Both legs of the angle, and the gusset, are the same thickness. There are two equal-diameter mounting holes placed symmetrically on one of the legs.
-給這個角度一個框架,在圓角內有個角和角板.和長度和角度有關,
+
 When we first run SolveSpace, we will begin with an empty part. Initially, our view of the part will be oriented onto the XY plane.
 
 The axes are also indicated by the three colored arrows at the bottom left; the X, Y, and Z axes are drawn in red, green, and blue respectively.
@@ -68,3 +68,7 @@ consists of 包含  join 連接  highlight 鮮明  coincident 一模一樣  achi
 hover 掃過  information 資訊  displayed 顯示  indicate 表示  horizontal 水平  entities 實體  perpendicular 垂直
 unexpected 出乎意料  two-dimensional 2D  solid 實體  transparent 透明的  roughly 大概  approximately 大約  alternating 改變
 STEP 圖檔格式
+
+
+solvespace 作業影片
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ON2xvtGjZSI" frameborder="0" allowfullscreen></iframe>
