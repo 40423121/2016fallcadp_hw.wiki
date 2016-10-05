@@ -71,4 +71,4 @@ STEP 圖檔格式
 
 
 solvespace 作業影片
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ON2xvtGjZSI" frameborder="0" allowfullscreen></iframe>
+https://youtu.be/ON2xvtGjZSI
